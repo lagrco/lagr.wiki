@@ -1,1 +1,2 @@
-Welcome to the lagerlog wiki!
+- [Company Naming Exercise](https://github.com/lagrco/lagr/wiki/Company-&-App-Name)
+- [Competitors](https://github.com/lagrco/lagr/wiki/Competitors)
