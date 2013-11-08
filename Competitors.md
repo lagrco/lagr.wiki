@@ -1,3 +1,8 @@
-- [Tavern](http://tavernapp.com)
-- [Untappd](https://untappd.com)
-- [Beer Buddy](http://www.beerbuddyapp.com)
+- [Tavern](https://github.com/lagrco/lagr/wiki/Tavern)
+- [Untappd](https://github.com/lagrco/lagr/wiki/Untappd)
+- [Beer Buddy](https://github.com/lagrco/lagr/wiki/Beer_Buddy)
+- Shindig
+- Bier Tab
+- Oh Beer
+- Local on Tap
+- Tappd That
