@@ -1,11 +1,12 @@
-# Name Suggestions
-
 ## Company/Organization Names
-
+- Lagrco
+    - [Twitter](https://twitter.com/lagrco)
+    - [Facebook Page](http://facebook.com/lagrco)
 
 ## App Names
 - The Lager
-- Lager Log ([lagerlog.it](http://lagerlog.it) is already owned)
+- Lager Log ([lagerlog.it](http://lagerlog.it) is already owned, by @chrisopedia)
+- Lagr ([lagr.co](http://lagr.co) is already owned, by @chrisopedia)
 
 ### Words
 - brew
