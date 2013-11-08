@@ -1,6 +1,6 @@
 - [Tavern](https://github.com/lagrco/lagr/wiki/Tavern)
 - [Untappd](https://github.com/lagrco/lagr/wiki/Untappd)
-- [Beer Buddy](https://github.com/lagrco/lagr/wiki/Beer_Buddy)
+- [Beer Buddy](https://github.com/lagrco/lagr/wiki/Beer-Buddy)
 - Shindig
 - Bier Tab
 - Oh Beer
