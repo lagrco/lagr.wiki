@@ -2,6 +2,8 @@
 - Lagrco
     - [Twitter](https://twitter.com/lagrco)
     - [Facebook Page](http://facebook.com/lagrco)
+    - [Instagram](http://instagram.com/lagrco)
+    - [Pinterest](http://pinterest.com/lagrco)
 
 ## App Names
 - The Lager
