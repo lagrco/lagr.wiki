@@ -1,5 +1,48 @@
-## Requirements
+# Mission Statement
+Tracking your beer so we can help you find your next beer!
+
+## Need to Have
+- Search for a beer
+- Create a new beer
+- Information for user to see
+    - Beer Name
+    - Brewery
+    - ABV
+    - Style
+- Rating (boolean, 3, 5, etc stars)
+    - no half stars
+    - no boolean, "world is not black and white"
+    - **4 stars, (a 3-star system with the 4th star being the trump card)**
 - Location (bought or drank?)
+    - Free form for the user
+    - Helper text to give them context on what information WE seek (we as in the dev team)
+    - Private "Home" location, with no actual location/coordinates
+- History
+    - Just need to be able to quickly see if i liked the beer or not
+    - Filter out based on rating ("show me everything above a 2-star")
+
+## Nice to Have
+- Professional/standardized image (ie label, bottle cap, vessel)
+- Information for user to see
+    - IBU
+    - Origin
+    - Sentiment (avg. % of likes)
+    - Total number of drinks
+- Export data (spreadsheet)
+- Comparison feature (a la Oh Beer)
+- Tally feature (@gjunkie suggests the logging UI should be different and very minimal, only showing you when you last drank the beer, and if you want update the rating)
+- Brewery Information, (ie location, beers they have, etc)
+- App to update Brewery information
+- Private, personalized/local tagging system, doesn't affect recommendations, only a categorization
+- History
+    - Search within history
+    - Filter by hash tag
+    - Adjust rating
+    - Filter based off rating
+
+## Possible User Request
+- Take a photo of beer
 
 ## Ideas
-- Take a photo of beer
+- wishlist
+- possible idea to do boolean rating, but expose 3 star system upon liking (true rating)
