@@ -14,7 +14,7 @@ Bier Tab | - | Portugese-specific app
 Brew Barrel | 1 | has no autocomplete for search
 Brew Gene | 1 | basic search, terrible design/UI
 Brewery Passport | - | more about check-ins to breweries
-[Brewski Me](https://github.com/lagrco/lagr/wiki/Brewski-Me) ((URL)[http://brewski.me/)) | 1 | doesn't feel completed
+[Brewski Me](https://github.com/lagrco/lagr/wiki/Brewski-Me) ([URL](http://brewski.me/)) | 1 | doesn't feel completed
 Craft Beer Directory | 
 Drynk Me | 
 Elixir | 
