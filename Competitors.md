@@ -17,7 +17,7 @@ Brewery Passport | - | more about check-ins to breweries
 [Brewski Me](https://github.com/lagrco/lagr/wiki/Brewski-Me) ([URL](http://brewski.me/)) | 1 | doesn't feel completed
 Craft Beer Directory | - | not for tracking, for creating a craft beer tour
 Drynk Me ([URL](http://drynk.me)) | 1 | Instagram for beer drinking
-Elixir | 
+Elixir | 1 | Instagram for beer drinking
 Find My Tap | 
 Hops | 
 I've Had That | 
