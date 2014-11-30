@@ -1,35 +1,50 @@
-- [Tavern](https://github.com/lagrco/lagr/wiki/Tavern)
-- [Untappd](https://github.com/lagrco/lagr/wiki/Untappd)
-- [Beer Buddy](https://github.com/lagrco/lagr/wiki/Beer-Buddy)
-- Shindig
-- Bier Tab
-- Oh Beer
-- Beer Tab
-- Elixir
-- Saucey
-- Hops
-- Brewski Me
-- Beer Fridge
-- Local Suds
-- Pintley
-- Beer Hunt
-- Swig
-- Beer Advocate
-- Stout
-- I've Had That
-- Brew Cred
-- Next Glass
-- Local on Tap
-- Tappd That
-- Brew Barrel
-- Beer Satchel
-- TapHunter
-- Find My Tap
-- Pocket Beer
-- Beer Citizen
-- Brew Gene
-- Brewery Passport
-- Craft Beer Directory
-- Beer Wizard
-- Drynk Me
-- Beerdog
+Name | Rating (1-5) | Review
+---- | -----------: | ------
+Beer Advocate | 
+[Beer Buddy](https://github.com/lagrco/lagr/wiki/Beer-Buddy) | 
+Beer Citizen | 
+Beer Fridge | 
+Beer Hunt | 
+Beer Tab | 
+Beer Satchel | 
+Beer Wizard | 
+Beerdog | 
+Bier Tab | 
+Brew Cred | 
+Brew Barrel | 
+Brew Gene | 
+Brewery Passport | 
+Brewski Me | 
+Craft Beer Directory | 
+Drynk Me | 
+Elixir | 
+Find My Tap | 
+Hops | 
+I've Had That | 
+Local on Tap | 
+Local Suds | 
+Next Glass | 
+Oh Beer | 
+Pintley | 
+Pocket Beer | 
+Saucey | 
+Shindig | 
+Stout | 
+Swig | 
+Tap Hunter | 
+Tappd That | 
+[Tavern](https://github.com/lagrco/lagr/wiki/Tavern) | 
+[Untappd](https://github.com/lagrco/lagr/wiki/Untappd) | 
+
+
+
+
+
+
+
+
+
+
+
+
+
