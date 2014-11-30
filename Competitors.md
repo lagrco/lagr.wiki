@@ -18,13 +18,13 @@ Brewery Passport | - | more about check-ins to breweries
 Craft Beer Directory | - | not for tracking, for creating a craft beer tour
 Drynk Me ([URL](http://drynk.me)) | 1 | Instagram for beer drinking
 Elixir | 1 | Instagram for beer drinking
-Find My Tap | 
-Hops | 
-I've Had That | 
-Local on Tap | 
-Local Suds | 
+Find My Tap | - | Finding beers near you
+[Hops](https://github.com/lagrco/lagr/wiki/Hops) ([URL](http://hops-app.com/)) | 2 | focused on beers near you and not tracking
+I've Had That ([URL](http://ivehadthat.com/)) | - | more for community forum-like to discuss
+Local on Tap | 1 | seems better suited for Breweries to login and update their lineup
+Local Suds | - | broken!!!
 Next Glass | 
-Oh Beer | 
+[Oh Beer](https://github.com/lagrco/lagr/wiki/Oh-Beer) ([URL](http://www.ohbeer.com/)) | 1 | more focused on comparing beers
 Pintley | 
 Pocket Beer | 
 Saucey | 
