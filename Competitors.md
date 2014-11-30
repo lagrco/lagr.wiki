@@ -1,5 +1,5 @@
-Name | Rating (1-5) | URL    | Comments
----- | -----------: | ------ | --------
+Name | Rating | URL    | Comments
+---- | -----: | ------ | --------
 [Beer Advocate](https://github.com/lagrco/lagr/wiki/Beer-Advocate) | 3 | http://www.beeradvocate.com/app/ | lots of info, not tracking focused
 [Beer Buddy](https://github.com/lagrco/lagr/wiki/Beer-Buddy) | 
 Beer Citizen | 
