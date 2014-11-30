@@ -15,3 +15,4 @@ A lot of detailed information, but not very focused on helping find your next be
 * Slow loading as it feels like a web app wrapped in iOS
 * Not focused on tracking beer, more about information
 * Rating is too granular, its on a sliding scale rather than star or point system
+* required login
