@@ -2,7 +2,8 @@
 Tracking your beer so we can help you find your next beer!
 
 ## Need to Have
-- Search for a beer
+- Search for a beer/take picture of barcode
+- Not required to login, store locally or in iCloud if wanted
 - Create a new beer
 - Information for user to see
     - Beer Name
@@ -39,6 +40,8 @@ Tracking your beer so we can help you find your next beer!
     - Filter by hash tag
     - Adjust rating
     - Filter based off rating
+- News feed of beer related stuff including events, releases, etc.
+- Ratebeer.com integration
 
 ## Possible User Request
 - Take a photo of beer
@@ -46,3 +49,6 @@ Tracking your beer so we can help you find your next beer!
 ## Ideas
 - wishlist
 - possible idea to do boolean rating, but expose 3 star system upon liking (true rating)
+- using square as inspiration, allow breweries to log into system and upload their own data
+- export format system that can be used and adopted by other apps
+- log how you consumed it, either on tap, in can, in bottle, in growler, etc
