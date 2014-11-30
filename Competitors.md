@@ -3,7 +3,7 @@ Name | Rating | Comments
 [Beer Advocate](https://github.com/lagrco/lagr/wiki/Beer-Advocate) ([URL](http://www.beeradvocate.com/app/)) | 2 | lots of info, not tracking focused
 [Beer Buddy](https://github.com/lagrco/lagr/wiki/Beer-Buddy) ([URL](http://www.beerbuddyapp.com)) | 3 | accurate scanning, too complexed rating
 [Beer Citizen](https://github.com/lagrco/lagr/wiki/Beer-Citizen) ([URL](https://www.beercitizen.com/)) | 1 | overall clunky
-Beer Fridge | 
+[Beer Fridge](https://github.com/lagrco/lagr/wiki/Beer-Fridge) | - | broken!!!
 Beer Hunt | 
 Beer Tab | 
 Beer Satchel | 
