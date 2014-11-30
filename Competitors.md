@@ -4,5 +4,32 @@
 - Shindig
 - Bier Tab
 - Oh Beer
+- Beer Tab
+- Elixir
+- Saucey
+- Hops
+- Brewski Me
+- Beer Fridge
+- Local Suds
+- Pintley
+- Beer Hunt
+- Swig
+- Beer Advocate
+- Stout
+- I've Had That
+- Brew Cred
+- Next Glass
 - Local on Tap
 - Tappd That
+- Brew Barrel
+- Beer Satchel
+- TapHunter
+- Find My Tap
+- Pocket Beer
+- Beer Citizen
+- Brew Gene
+- Brewery Passport
+- Craft Beer Directory
+- Beer Wizard
+- Drynk Me
+- Beerdog
