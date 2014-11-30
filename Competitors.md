@@ -5,12 +5,12 @@ Name | Rating | Comments
 [Beer Citizen](https://github.com/lagrco/lagr/wiki/Beer-Citizen) ([URL](https://www.beercitizen.com/)) | 1 | overall clunky
 [Beer Fridge](https://github.com/lagrco/lagr/wiki/Beer-Fridge) | - | broken!!!
 Beer Hunt | - | not a beer tracking app 
-[Beer Tab](https://github.com/lagrco/lagr/wiki/Beer-Tab) ([URL](http://beertabapp.com/)) | 3 | great search, but reviewing lacks
 [Beer Satchel](https://github.com/lagrco/lagr/wiki/Beer-Satchel) ([URL](http://beersatchel.com/)) | 2 | limited rating system
-Beer Wizard | 
-Beerdog | 
-Bier Tab | 
-Brew Cred | 
+[Beer Tab](https://github.com/lagrco/lagr/wiki/Beer-Tab) ([URL](http://beertabapp.com/)) | 3 | great search, but reviewing lacks
+Beer Wizard | - | specific to a store
+Beerdog | 1 | a beer-specific Instagram, no ratings
+Bier Tab | - | Portugese-specific app
+[Brew Cred](https://github.com/lagrco/lagr/wiki/Beer-Tab) | 1 | good info on brewery, but more focused on gaming than tracking
 Brew Barrel | 
 Brew Gene | 
 Brewery Passport | 
