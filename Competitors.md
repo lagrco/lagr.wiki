@@ -11,10 +11,10 @@ Beer Wizard | - | specific to a store
 Beerdog | 1 | a beer-specific Instagram, no ratings
 Bier Tab | - | Portugese-specific app
 [Brew Cred](https://github.com/lagrco/lagr/wiki/Beer-Tab) | 1 | good info on brewery, but more focused on gaming than tracking
-Brew Barrel | 
-Brew Gene | 
-Brewery Passport | 
-Brewski Me | 
+Brew Barrel | 1 | has no autocomplete for search
+Brew Gene | 1 | basic search, terrible design/UI
+Brewery Passport | - | more about check-ins to breweries
+[Brewski Me](https://github.com/lagrco/lagr/wiki/Brewski-Me) ((URL)[http://brewski.me/)) | 1 | doesn't feel completed
 Craft Beer Directory | 
 Drynk Me | 
 Elixir | 
