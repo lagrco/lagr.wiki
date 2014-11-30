@@ -25,16 +25,15 @@ Local on Tap | 1 | seems better suited for Breweries to login and update their l
 Local Suds | - | broken!!!
 Next Glass | 
 [Oh Beer](https://github.com/lagrco/lagr/wiki/Oh-Beer) ([URL](http://www.ohbeer.com/)) | 1 | more focused on comparing beers
-Pintley | 
-Pocket Beer | 
-Saucey | 
-Shindig | 
-Stout | 
-Swig | 
-Tap Hunter | 
-Tappd That | 
-[Tavern](https://github.com/lagrco/lagr/wiki/Tavern) | 
-[Untappd](https://github.com/lagrco/lagr/wiki/Untappd) | 
+Pintley | 1 | terrible UI
+Pocket Beer | 1 | only allows favorites and have to pay for that feature
+Saucey | - | designed for delivery of beer, not tracking
+Stout | 1 | more of a recommendation engine, just not very good at it
+Swig | 1 | Instagram for beer drinkers
+Tap Hunter | - | not for tracking, for finding beers on tap
+Tappd That | 2 | Uses Untappd, but better interface
+[Tavern](https://github.com/lagrco/lagr/wiki/Tavern) | 1 | Instagram for beer drinkers
+[Untappd](https://github.com/lagrco/lagr/wiki/Untappd) | 2 | More like 4square for beer
 
 
 
