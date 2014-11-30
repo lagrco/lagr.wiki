@@ -4,7 +4,7 @@ Name | Rating | Comments
 [Beer Buddy](https://github.com/lagrco/lagr/wiki/Beer-Buddy) ([URL](http://www.beerbuddyapp.com)) | 3 | accurate scanning, too complexed rating
 [Beer Citizen](https://github.com/lagrco/lagr/wiki/Beer-Citizen) ([URL](https://www.beercitizen.com/)) | 1 | overall clunky
 [Beer Fridge](https://github.com/lagrco/lagr/wiki/Beer-Fridge) | - | broken!!!
-Beer Hunt | 
+Beer Hunt | - | not a beer tracking app 
 Beer Tab | 
 Beer Satchel | 
 Beer Wizard | 
