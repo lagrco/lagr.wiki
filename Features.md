@@ -23,6 +23,7 @@ Tracking your beer so we can help you find your next beer!
     - Filter out based on rating ("show me everything above a 2-star")
 
 ## Nice to Have
+- "Need a Taxi?" => search for a nearby taxi service? maybe partner with a service that you directly call
 - Professional/standardized image (ie label, bottle cap, vessel)
 - Information for user to see
     - IBU
