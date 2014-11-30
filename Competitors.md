@@ -5,7 +5,7 @@ Name | Rating | Comments
 [Beer Citizen](https://github.com/lagrco/lagr/wiki/Beer-Citizen) ([URL](https://www.beercitizen.com/)) | 1 | overall clunky
 [Beer Fridge](https://github.com/lagrco/lagr/wiki/Beer-Fridge) | - | broken!!!
 Beer Hunt | - | not a beer tracking app 
-Beer Tab | 
+[Beer Tab](https://github.com/lagrco/lagr/wiki/Beer-Tab) ([URL](http://beertabapp.com/)) | 3 | great search, but reviewing lacks
 Beer Satchel | 
 Beer Wizard | 
 Beerdog | 
