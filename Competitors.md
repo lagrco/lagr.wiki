@@ -23,7 +23,7 @@ Find My Tap | - | Finding beers near you
 I've Had That ([URL](http://ivehadthat.com/)) | - | more for community forum-like to discuss
 Local on Tap | 1 | seems better suited for Breweries to login and update their lineup
 Local Suds | - | broken!!!
-Next Glass | 
+Next Glass | 3 | doesn't help me find new beers
 [Oh Beer](https://github.com/lagrco/lagr/wiki/Oh-Beer) ([URL](http://www.ohbeer.com/)) | 1 | more focused on comparing beers
 Pintley | 1 | terrible UI
 Pocket Beer | 1 | only allows favorites and have to pay for that feature
