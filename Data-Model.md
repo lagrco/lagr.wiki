@@ -23,6 +23,7 @@
 * image
 * release
 * ibu
+* availability
 * tasting
     * Appearance
     * Aroma
