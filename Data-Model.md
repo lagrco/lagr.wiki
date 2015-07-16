@@ -23,6 +23,12 @@
 * image
 * release
 * ibu
+* tasting
+    * Appearance
+    * Aroma
+    * Taste
+    * Palate
+    * Overall
 
 ## Location
 
