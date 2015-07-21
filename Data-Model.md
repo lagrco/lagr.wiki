@@ -1,19 +1,24 @@
 ## Entry
 
-* User (the who)
-* Beer (the what)
+* User (Class)
+* Beer (Class)
 * location (the where)
 * dateConsumed (the when)
 * Rating (the why)
 * Vessel (the how)
 
-## User
+## User (the who)
 
 * name
+    * first
+    * last
+    * full name
 * age
+    * birthdate
+* username
 * location
 
-## Beer
+## Beer (the what)
 
 * name
 * brewery
@@ -31,18 +36,18 @@
     * Palate
     * Overall
 
-## Location
+## Location (the where)
 
-## dateConsumed
+## dateConsumed (the when)
 
-## Rating
+## Rating (the why)
 
 * Gotta Have It
 * Love it
 * Like It
 * Wouldn't Drink Again
 
-## Vessel
+## Vessel (the how)
 
 * on tap
 * bottle
