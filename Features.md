@@ -53,3 +53,5 @@ Tracking your beer so we can help you find your next beer!
 - using square as inspiration, allow breweries to log into system and upload their own data
 - export format system that can be used and adopted by other apps
 - log how you consumed it, either on tap, in can, in bottle, in growler, etc
+- http://www.craftbeer.com/beer-styles
+- https://en.wikipedia.org/wiki/List_of_beer_styles
